@@ -1,0 +1,18 @@
+{
+  "name": "Collector Field App",
+  "short_name": "Collector",
+  "description": "Mobile-first field collection and client navigation starter.",
+  "theme_color": "#112d35",
+  "background_color": "#0d1c22",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
